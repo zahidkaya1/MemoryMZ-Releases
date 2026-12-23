@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "product": "MemoryMZ",
+  "releases": [
+    {
+      "platform": "android",
+      "architecture": "arm64",
+      "distribution": "direct",
+      "channel": "stable",
+      "status": "published",
+      "version": "1.1.3",
+      "publishedAt": "2026-12-21T18:32:45Z",
+      "releaseUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/tag/v1.1.3",
+      "downloadUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/download/v1.1.3/MemoryMZ-v1.1.3-Android.apk",
+      "fileName": "MemoryMZ-v1.1.3-Android.apk",
+      "sizeBytes": 36562430,
+      "sha256": "fec34bab15fe7c50ab47499af3e940cbe0d65c04c2336cf3a158127df88e224c",
+      "notesTr": "Kart eşleştirme oyunu; tek oyunculu, iki oyunculu ve bot modları, dört zorluk, dört kart teması ve 21 başarım.",
+      "notesEn": "Card matching game with single-player, local multiplayer and bot modes, four difficulties, four card themes and 21 achievements."
+    },
+    {
+      "platform": "windows",
+      "architecture": "x64",
+      "distribution": "direct",
+      "channel": "stable",
+      "status": "published",
+      "version": "1.1.3",
+      "publishedAt": "2026-12-21T18:32:45Z",
+      "releaseUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/tag/v1.1.3",
+      "downloadUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/download/v1.1.3/MemoryMZ-v1.1.3-Windows-x64.zip",
+      "fileName": "MemoryMZ-v1.1.3-Windows-x64.zip",
+      "sizeBytes": 42477459,
+      "sha256": "06e65af14fa3ede575bbab7b54c7be5885d0627d43f514cbcdb584ae32a47821",
+      "notesTr": "Kart eşleştirme oyunu; tek oyunculu, iki oyunculu ve bot modları, dört zorluk, dört kart teması ve 21 başarım.",
+      "notesEn": "Card matching game with single-player, local multiplayer and bot modes, four difficulties, four card themes and 21 achievements."
+    }
+  ]
+}
