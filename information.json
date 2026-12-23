@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "product": "MemoryMZ",
+  "entries": [
+    {
+      "id": "welcome-001",
+      "type": "announcement",
+      "status": "published",
+      "titleTr": "MemoryMZ'ye hoş geldiniz!",
+      "titleEn": "Welcome to MemoryMZ!",
+      "bodyTr": "Haberleri, geliştirme notlarını ve gelecek planlarını bu merkezden takip edebilirsiniz.",
+      "bodyEn": "Follow news, developer notes and future plans from this center.",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "priority": 1,
+      "platforms": []
+    },
+    {
+      "id": "roadmap-130",
+      "type": "roadmap",
+      "status": "published",
+      "titleTr": "v1.3.0 – Görsel dönüşüm",
+      "titleEn": "v1.3.0 – Visual transformation",
+      "bodyTr": "Modern görünüm, çocuk modu, yeni temalar ve kişiselleştirme planlanıyor. Kapsam değişebilir.",
+      "bodyEn": "Modern appearance, child mode, new themes and customization are planned. Scope may change.",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "priority": 5,
+      "platforms": []
+    },
+    {
+      "id": "roadmap-140",
+      "type": "roadmap",
+      "status": "published",
+      "titleTr": "v1.4.0 – İlerleme ve ödüller",
+      "titleEn": "v1.4.0 – Progression and rewards",
+      "bodyTr": "İstatistikler, başarımlar ve oyuncu ilerlemesi planlanıyor.",
+      "bodyEn": "Statistics, achievements and player progression are planned.",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "priority": 4,
+      "platforms": []
+    },
+    {
+      "id": "roadmap-150",
+      "type": "roadmap",
+      "status": "published",
+      "titleTr": "v1.5.0 – Oynanış ve rekabet",
+      "titleEn": "v1.5.0 – Gameplay and competition",
+      "bodyTr": "Yeni oyun modları ve rekabet özellikleri planlanıyor.",
+      "bodyEn": "New game modes and competitive features are planned.",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "priority": 3,
+      "platforms": []
+    },
+    {
+      "id": "roadmap-160",
+      "type": "roadmap",
+      "status": "published",
+      "titleTr": "v1.6.0 – Macera",
+      "titleEn": "v1.6.0 – Adventure",
+      "bodyTr": "Yeni yaratıcı oyun modları planlanıyor.",
+      "bodyEn": "New creative game modes are planned.",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "priority": 2,
+      "platforms": []
+    },
+    {
+      "id": "roadmap-200",
+      "type": "roadmap",
+      "status": "published",
+      "titleTr": "v2.0.0 – Çevrim içi oyun",
+      "titleEn": "v2.0.0 – Online play",
+      "bodyTr": "Çevrim içi oyun uzun vadeli bir hedeftir.",
+      "bodyEn": "Online play is a long-term goal.",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "priority": 1,
+      "platforms": []
+    },
+    {
+      "id": "dev-120",
+      "type": "developer-note",
+      "status": "published",
+      "titleTr": "v1.2.0 geliştirme çalışmaları",
+      "titleEn": "v1.2.0 development",
+      "bodyTr": "Çoklu platform, güncelleme kontrolü ve destek altyapısı üzerinde çalışılıyor. Sürüm henüz yayımlanmadı.",
+      "bodyEn": "Work is underway on multiplatform support, update checks and support infrastructure. The version has not yet been released.",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "priority": 1,
+      "platforms": []
+    }
+  ]
+}
