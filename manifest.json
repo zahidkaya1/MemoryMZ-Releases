@@ -8,15 +8,15 @@
       "distribution": "direct",
       "channel": "stable",
       "status": "published",
-      "version": "1.1.3",
-      "publishedAt": "2026-12-21T18:32:45Z",
-      "releaseUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/tag/v1.1.3",
-      "downloadUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/download/v1.1.3/MemoryMZ-v1.1.3-Android.apk",
-      "fileName": "MemoryMZ-v1.1.3-Android.apk",
-      "sizeBytes": 36562430,
-      "sha256": "fec34bab15fe7c50ab47499af3e940cbe0d65c04c2336cf3a158127df88e224c",
-      "notesTr": "Kart eşleştirme oyunu; tek oyunculu, iki oyunculu ve bot modları, dört zorluk, dört kart teması ve 21 başarım.",
-      "notesEn": "Card matching game with single-player, local multiplayer and bot modes, four difficulties, four card themes and 21 achievements."
+      "version": "1.2.0",
+      "publishedAt": "2026-12-29T20:53:57Z",
+      "releaseUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/tag/v1.2.0",
+      "downloadUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/download/v1.2.0/MemoryMZ-1.2.0-android-arm64.apk",
+      "fileName": "MemoryMZ-1.2.0-android-arm64.apk",
+      "sizeBytes": 42206112,
+      "sha256": "14a04b99f5479bf8da353d4e76acff2cdd495014eabd1de30b6f2cd0cdc4fb9b",
+      "notesTr": "Skorlarını ve başarımlarını yedekle, geri yükle veya mevcut kayıtlarınla birleştir. Güncelleme Merkezi’nde yeni sürümleri kontrol et. Bilgi ve Destek bölümünde duyurulara ve rehberlere ulaş.",
+      "notesEn": "Back up your scores and achievements, restore them, or merge them with existing progress. Check for new versions in the Update Center and find news and guides in Info & Support."
     },
     {
       "platform": "windows",
@@ -24,15 +24,15 @@
       "distribution": "direct",
       "channel": "stable",
       "status": "published",
-      "version": "1.1.3",
-      "publishedAt": "2026-12-21T18:32:45Z",
-      "releaseUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/tag/v1.1.3",
-      "downloadUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/download/v1.1.3/MemoryMZ-v1.1.3-Windows-x64.zip",
-      "fileName": "MemoryMZ-v1.1.3-Windows-x64.zip",
-      "sizeBytes": 42477459,
-      "sha256": "06e65af14fa3ede575bbab7b54c7be5885d0627d43f514cbcdb584ae32a47821",
-      "notesTr": "Kart eşleştirme oyunu; tek oyunculu, iki oyunculu ve bot modları, dört zorluk, dört kart teması ve 21 başarım.",
-      "notesEn": "Card matching game with single-player, local multiplayer and bot modes, four difficulties, four card themes and 21 achievements."
+      "version": "1.2.0",
+      "publishedAt": "2026-12-29T20:53:57Z",
+      "releaseUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/tag/v1.2.0",
+      "downloadUrl": "https://github.com/zahidkaya1/MemoryMZ-Releases/releases/download/v1.2.0/MemoryMZ-1.2.0-windows-x64.zip",
+      "fileName": "MemoryMZ-1.2.0-windows-x64.zip",
+      "sizeBytes": 42534013,
+      "sha256": "f29c450a2b27833b65d3b40d76a720448cf7b7cc93d7302cd52524e169cbdf61",
+      "notesTr": "Skorlarını ve başarımlarını yedekle, geri yükle veya mevcut kayıtlarınla birleştir. Güncelleme Merkezi’nde yeni sürümleri kontrol et. Bilgi ve Destek bölümünde duyurulara ve rehberlere ulaş.",
+      "notesEn": "Back up your scores and achievements, restore them, or merge them with existing progress. Check for new versions in the Update Center and find news and guides in Info & Support."
     }
   ]
 }
